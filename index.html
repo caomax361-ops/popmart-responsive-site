@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POP MART 灵感收藏站</title>
+    <meta
+      name="description"
+      content="泡泡玛特主题响应式单页网站，包含下拉导航、轮播、胶囊导航、卡片、表格和表单模块。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="top-nav" aria-label="主导航">
+        <a class="brand" href="#home" aria-label="返回首页">
+          <span class="brand-mark">PM</span>
+          <span class="brand-text">POP MART 灵感收藏站</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="primary-menu">
+          <ul class="nav-list">
+            <li><a href="#home">首页</a></li>
+            <li class="dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false">
+                热门 IP
+                <span aria-hidden="true">▾</span>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#series">THE MONSTERS</a></li>
+                <li><a href="#series">MOLLY</a></li>
+                <li><a href="#series">SKULLPANDA</a></li>
+                <li><a href="#series">CRYBABY</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false">
+                探索模块
+                <span aria-hidden="true">▾</span>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#capsules">胶囊导航</a></li>
+                <li><a href="#cards">图文卡片</a></li>
+                <li><a href="#data">热度表格</a></li>
+                <li><a href="#join">收藏表单</a></li>
+              </ul>
+            </li>
+            <li><a href="#join" class="nav-cta">加入收藏</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Blind Box / Designer Toys / Collection</p>
+          <h1>POP MART 主题灵感宇宙</h1>
+          <p>
+            以泡泡玛特潮玩收藏为视觉主题，集中展示热门系列、上新节奏、收藏数据与互动表单。
+          </p>
+        </div>
+
+        <div class="carousel" aria-label="泡泡玛特主题图片轮播">
+          <div class="carousel-track">
+            <article class="slide is-active">
+              <img src="assets/images/hero-01.jpg" alt="POP MART 官方资源域下载的潮玩展示图" />
+              <div class="slide-caption">
+                <span>Featured</span>
+                <strong>盲盒收藏热潮</strong>
+              </div>
+            </article>
+            <article class="slide">
+              <img src="assets/images/hero-02.jpg" alt="POP MART 官方资源域下载的玩偶系列展示图" />
+              <div class="slide-caption">
+                <span>New Drop</span>
+                <strong>柔软挂件与趣味角色</strong>
+              </div>
+            </article>
+            <article class="slide">
+              <img src="assets/images/hero-03.jpg" alt="POP MART 官方静态资源域下载的活动展示图" />
+              <div class="slide-caption">
+                <span>Collection</span>
+                <strong>主题陈列与限量氛围</strong>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-btn prev" type="button" aria-label="上一张">‹</button>
+          <button class="carousel-btn next" type="button" aria-label="下一张">›</button>
+
+          <div class="carousel-footer">
+            <div class="indicators" aria-label="轮播指示器">
+              <button class="indicator is-active" type="button" aria-label="切换到第 1 张"></button>
+              <button class="indicator" type="button" aria-label="切换到第 2 张"></button>
+              <button class="indicator" type="button" aria-label="切换到第 3 张"></button>
+            </div>
+            <button class="play-toggle" type="button" aria-pressed="false">暂停播放</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="capsules">
+        <div class="capsule-tabs" role="tablist" aria-label="系列内容切换">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab="popular">
+            热门系列
+          </button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="new">
+            新品速递
+          </button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="collect">
+            收藏推荐
+          </button>
+        </div>
+
+        <div class="tab-panels">
+          <article class="tab-panel is-active" data-panel="popular">
+            <img src="assets/images/card-labubu.jpg" alt="THE MONSTERS 热门系列小图" />
+            <div>
+              <h3>热门系列</h3>
+              <p>聚焦 THE MONSTERS、MOLLY、SKULLPANDA 等高关注 IP，适合放在首页核心推荐区域。</p>
+            </div>
+          </article>
+          <article class="tab-panel" data-panel="new">
+            <img src="assets/images/card-crybaby.jpg" alt="新品速递系列小图" />
+            <div>
+              <h3>新品速递</h3>
+              <p>展示新发售、新补货、预约提醒等信息，方便用户快速浏览本期重点内容。</p>
+            </div>
+          </article>
+          <article class="tab-panel" data-panel="collect">
+            <img src="assets/images/card-molly.jpg" alt="收藏推荐系列小图" />
+            <div>
+              <h3>收藏推荐</h3>
+              <p>按角色、主题、色彩和场景组合推荐收藏路线，让页面更像一个可探索的潮玩手册。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="cards">
+        <div class="section-heading">
+          <p class="eyebrow">Character Cards</p>
+          <h2>图文卡片组件</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="toy-card">
+            <img src="assets/images/card-labubu.jpg" alt="THE MONSTERS 系列展示图" />
+            <div class="card-body">
+              <span class="tag">THE MONSTERS</span>
+              <h3>LABUBU 灵感位</h3>
+              <p>用活泼表情、毛绒质感和强识别度角色，呈现年轻收藏者喜爱的探索感。</p>
+            </div>
+          </article>
+          <article class="toy-card">
+            <img src="assets/images/card-molly.jpg" alt="MOLLY 系列展示图" />
+            <div class="card-body">
+              <span class="tag">MOLLY</span>
+              <h3>经典收藏核心</h3>
+              <p>MOLLY 适合承载品牌经典、艺术联名和高辨识度陈列内容。</p>
+            </div>
+          </article>
+          <article class="toy-card">
+            <img src="assets/images/card-skullpanda.jpg" alt="SKULLPANDA 系列展示图" />
+            <div class="card-body">
+              <span class="tag">SKULLPANDA</span>
+              <h3>暗色美学角色</h3>
+              <p>以更强的风格化表达制造反差，适合做系列视觉焦点。</p>
+            </div>
+          </article>
+          <article class="toy-card">
+            <img src="assets/images/card-crybaby.jpg" alt="CRYBABY 系列展示图" />
+            <div class="card-body">
+              <span class="tag">CRYBABY</span>
+              <h3>情绪化表达</h3>
+              <p>强调情绪、故事与可爱张力，让卡片在内容上更具记忆点。</p>
+            </div>
+          </article>
+          <article class="toy-card">
+            <img src="assets/images/card-dimoo.jpg" alt="DIMOO 系列展示图" />
+            <div class="card-body">
+              <span class="tag">DIMOO</span>
+              <h3>梦境系列展示</h3>
+              <p>适合柔和梦幻的展示分区，与高饱和色块形成平衡。</p>
+            </div>
+          </article>
+          <article class="toy-card">
+            <img src="assets/images/hero-02.jpg" alt="POP BEAN 系列展示图" />
+            <div class="card-body">
+              <span class="tag">POP BEAN</span>
+              <h3>挂件周边推荐</h3>
+              <p>补充毛绒挂件、钥匙扣与日常搭配类内容，丰富页面商品层次。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="data">
+        <div class="section-heading">
+          <p class="eyebrow">Data Table</p>
+          <h2>系列热度表格</h2>
+        </div>
+        <div class="table-wrap" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th>系列</th>
+                <th>关注热度</th>
+                <th>发售状态</th>
+                <th>推荐指数</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>THE MONSTERS</td>
+                <td>高</td>
+                <td>热门补货</td>
+                <td>★★★★★</td>
+              </tr>
+              <tr>
+                <td>MOLLY</td>
+                <td>高</td>
+                <td>经典常驻</td>
+                <td>★★★★☆</td>
+              </tr>
+              <tr>
+                <td>SKULLPANDA</td>
+                <td>高</td>
+                <td>主题上新</td>
+                <td>★★★★★</td>
+              </tr>
+              <tr>
+                <td>CRYBABY</td>
+                <td>中高</td>
+                <td>联名关注</td>
+                <td>★★★★☆</td>
+              </tr>
+              <tr>
+                <td>DIMOO</td>
+                <td>中高</td>
+                <td>梦幻系列</td>
+                <td>★★★★☆</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section form-section" id="join">
+        <div class="section-heading">
+          <p class="eyebrow">Collector Form</p>
+          <h2>收藏偏好表单</h2>
+        </div>
+
+        <form class="collector-form" novalidate>
+          <div class="form-grid">
+            <label>
+              昵称
+              <input type="text" name="name" placeholder="请输入昵称" required />
+            </label>
+            <label>
+              邮箱
+              <input type="email" name="email" placeholder="name@example.com" required />
+            </label>
+            <label>
+              偏好系列
+              <select name="series" required>
+                <option value="">请选择</option>
+                <option>THE MONSTERS</option>
+                <option>MOLLY</option>
+                <option>SKULLPANDA</option>
+                <option>CRYBABY</option>
+                <option>DIMOO</option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>收藏阶段</legend>
+              <label class="choice"><input type="radio" name="level" value="new" required /> 刚开始</label>
+              <label class="choice"><input type="radio" name="level" value="fan" /> 稳定收藏</label>
+              <label class="choice"><input type="radio" name="level" value="expert" /> 深度玩家</label>
+            </fieldset>
+          </div>
+
+          <label>
+            留言
+            <textarea name="message" rows="4" placeholder="想记录的系列、角色或购买计划"></textarea>
+          </label>
+
+          <label class="checkbox-row">
+            <input type="checkbox" name="updates" />
+            接收新品提醒和收藏灵感
+          </label>
+
+          <button class="submit-btn" type="submit">提交收藏偏好</button>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>图片素材来自 POP MART 官方/资源域下载，本页为静态前端功能展示。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
